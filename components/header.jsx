@@ -26,7 +26,7 @@ export default function Header() {
     <Link href="/" className="flex items-center gap-2">
       <Image
         src={"/logos/logo-s.png"}
-        alt="Splitr Logo"
+        alt="SplitHub Logo"
         width={140}
         height={50}
         className="h-9 w-auto object-contain"
